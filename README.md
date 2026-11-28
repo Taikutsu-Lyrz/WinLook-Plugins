@@ -36,16 +36,18 @@ Adds YouTube and YouTube Music metadata and playback controls to WinLook.
 
 ## File Converter
 
-Convert files locally by dropping them onto the WinLook pill. The optional converter uses [Filee by Myeonggu Kim (KnifeLemon) and contributors](https://github.com/KnifeLemon/Filee).
+Convert images locally by dropping them onto the WinLook pill. This optional plugin uses [ImageMagick](https://imagemagick.org/), the image engine used by [Filee by Myeonggu Kim (KnifeLemon) and contributors](https://github.com/KnifeLemon/Filee).
 
 1. Open **Plugins → File Converter** in a WinLook build that includes the integration.
-2. Choose **Download Filee** to get the separate Windows installer or **Locate Filee…** to select `filee-cli.exe` from the official portable download.
+2. Choose **Install image converter**. WinLook downloads the verified 12.2 MB [portable ImageMagick archive](https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-36) and installs its command-line engine.
 3. Under **File drop**, choose **Ask every time**, **Left to share, right to convert**, **Share only**, or **Convert only**.
 4. Drop files onto the pill, select an output format and folder, and start the conversion. WinLook preserves the originals.
+
+Supports PNG, JPEG, WebP, BMP, GIF, TIFF, ICO, and AVIF. Animated and multipage images use the first frame or page.
 
 ## Release files
 
 Each release provides a catalog manifest and the downloadable ZIPs. WinLook verifies their size and SHA-256 checksum. The LanDrop release also includes its matching helper source. The Quick Share runtime uses [MultiDrop](https://github.com/digitaldanis/multidrop) under GPL-3.0-or-later.
 
-File Converter is listed in `plugins.json` with `provider: "filee"`. WinLook resolves the Windows installer from [Filee’s official releases](https://github.com/KnifeLemon/Filee/releases).
+File Converter is listed in `plugins.json` with `provider: "imagemagick"`. WinLook checks the portable engine’s SHA-256 before installation.
 

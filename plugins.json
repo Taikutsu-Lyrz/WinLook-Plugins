@@ -12,10 +12,10 @@
     {
       "id": "chrome-companion",
       "name": "Chrome companion",
-      "description": "Add YouTube and YouTube Music metadata and playback controls to WinLook.",
-      "version": "0.2",
+      "description": "Add YouTube and YouTube Music metadata, playback controls, and waveforms for readable media.",
+      "version": "1.2.0",
       "asset": "WinLook-Chrome-Companion.zip",
-      "sha256": "6035d0c536819e69997291cacf5820de66651aa3d8311c334f812ee98d9616f1"
+      "sha256": "826a118924a9893add4f63b3391b89ebb4162101e38216fb2eb9d5db5de25d4a"
     },
     {
       "id": "desktop-lyrics",
@@ -27,9 +27,9 @@
     {
       "id": "file-converter",
       "name": "File Converter",
-      "description": "Convert dropped files locally using Filee by Myeonggu Kim (KnifeLemon) and contributors.",
-      "version": "2.5.0",
-      "provider": "filee"
+      "description": "Convert common image formats locally with a 12.2 MB ImageMagick download. Inspired by Filee by Myeonggu Kim (KnifeLemon) and contributors.",
+      "version": "7.1.2-36",
+      "provider": "imagemagick"
     }
   ]
 }
