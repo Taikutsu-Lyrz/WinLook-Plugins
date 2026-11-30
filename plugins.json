@@ -5,9 +5,9 @@
       "id": "landrop",
       "name": "LanDrop",
       "description": "Share files from the pill with LanDrop, LocalSend, and compatible Quick Share devices.",
-      "version": "0.2.1",
+      "version": "0.2.11",
       "asset": "LanDrop-WinLook-Plugin_x64.zip",
-      "sha256": "54ffc5787f334e6f0c420d97b347eee73730feb28aae26affc81be3e5fecc3c5"
+      "sha256": "b45a07b6b7711f26bac625f0fc4f4dbfdcc12d2feb1bbe012482519949632f66"
     },
     {
       "id": "chrome-companion",
