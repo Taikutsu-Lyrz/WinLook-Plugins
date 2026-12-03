@@ -26,6 +26,16 @@ Show timed lyrics on the desktop while music plays. Choose a style, animation, m
 
 Desktop Lyrics installs through the WinLook setup and can be restored from its plugin page.
 
+## Agent Status
+
+Follow Codex, OpenCode, Claude Code, and DeepSeek Harness from the WinLook pill. The details depend on the connected client and can include the chat title, elapsed time, activity, and a short final reply.
+
+1. Install WinLook 0.2.9 or later and open **All settings → Plugins → Agent Status**.
+2. Select **Install bundled plugin**, then choose the clients you use and select **Connect selected**. Automatic setup uses Node.js.
+3. Review the WinLook hooks in Codex if prompted. In WinLook, choose **Verify setup** to check for a signal from each connected client.
+
+Click an agent notice to return to its app or terminal. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/v0.2.9/agent-status)
+
 ## Chrome Companion
 
 Adds YouTube and YouTube Music metadata and playback controls to WinLook.
@@ -48,6 +58,8 @@ Supports PNG, JPEG, WebP, BMP, GIF, TIFF, ICO, and AVIF. Animated and multipage 
 ## Release files
 
 Each release provides a catalog manifest and the downloadable ZIPs. WinLook verifies their size and SHA-256 checksum. The LanDrop release also includes its matching helper source. The Quick Share runtime uses [MultiDrop](https://github.com/digitaldanis/multidrop) under GPL-3.0-or-later.
+
+Agent Status ships with WinLook. The release also provides the adapter source and checksum for manual setup and inspection.
 
 File Converter is listed in `plugins.json` with `provider: "imagemagick"`. WinLook checks the portable engine’s SHA-256 before installation.
 

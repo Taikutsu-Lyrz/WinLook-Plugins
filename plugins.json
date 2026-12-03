@@ -25,6 +25,13 @@
       "bundled": true
     },
     {
+      "id": "agent-status",
+      "name": "Agent Status",
+      "description": "Follow Codex, OpenCode, Claude Code, and DeepSeek Harness in the pill. See activity, reply previews, and requests for attention.",
+      "version": "0.1.0",
+      "bundled": true
+    },
+    {
       "id": "file-converter",
       "name": "File Converter",
       "description": "Convert common image formats locally with a 12.2 MB ImageMagick download. Inspired by Filee by Myeonggu Kim (KnifeLemon) and contributors.",
