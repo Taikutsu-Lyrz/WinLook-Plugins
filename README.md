@@ -34,15 +34,28 @@ Follow Codex, OpenCode, Claude Code, and DeepSeek Harness from the WinLook pill.
 2. Select **Install bundled plugin**, then choose the clients you use and select **Connect selected**. Automatic setup uses Node.js.
 3. Review the WinLook hooks in Codex if prompted. In WinLook, choose **Verify setup** to check for a signal from each connected client.
 
-Click an agent notice to return to its app or terminal. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/v0.2.9/agent-status)
+In WinLook 0.2.10, hold a compact agent notice to return to its app or terminal in click-to-expand mode. In hover-to-expand mode, click the notice. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/v0.2.10/agent-status)
 
 ## Chrome Companion
 
-Adds YouTube and YouTube Music metadata and playback controls to WinLook.
+Chrome Companion 1.6.1 adds YouTube and YouTube Music metadata, playback controls, waveforms for readable media, and support for capturing and reopening bookmarks.
 
 1. Open **Plugins → Chrome companion** and choose **Open extension folder**. Or download **WinLook-Chrome-Companion.zip** from the latest release and extract it.
 2. In Chrome, open `chrome://extensions`, enable **Developer mode**, and select **Load unpacked**. Choose the folder containing `manifest.json`.
 3. In **Plugins → Chrome companion**, select **Copy pairing key** and paste it into the extension options.
+4. If Chrome already has a copy loaded, use **Reload** on the extension card after replacing its files. To capture a bookmark from another site, select **Allow bookmarks on this site** in the companion when that tab is open.
+
+## Video Bookmarks
+
+Save the current spot in a video, an article, or a PDF from **Bookmark** in the pill’s Quick Actions. Open **Plugins → Video Bookmarks → View bookmarks** to reopen the item, copy its link, edit the position or note, or delete it.
+
+Use WinLook 0.2.10 and Chrome Companion 1.6.1 for browser capture. Install Video Bookmarks from **All settings → Plugins**. If the browser can’t read a position, enter the link and position manually. Bookmarks are stored on your PC.
+
+## Network Meter
+
+See live download and upload rates in the idle pill and expand it for the measured adapter, session totals, and **Reset session**. Install Network Meter from **All settings → Plugins**, then turn on **Show network meter**. Choose an adapter to override automatic selection. The meter measures traffic on one adapter, including local traffic.
+
+Video Bookmarks and Network Meter are separate downloads. For offline installation, open the [matching WinLook installer release](https://github.com/Taikutsu-Lyrz/WinLook/releases/tag/v0.2.10), download the relevant DLL, then choose **Install from file** in the plugin details.
 
 ## File Converter
 
@@ -57,7 +70,7 @@ Supports PNG, JPEG, WebP, BMP, GIF, TIFF, ICO, and AVIF. Animated and multipage 
 
 ## Release files
 
-Each release provides a catalog manifest and the downloadable ZIPs. WinLook verifies their size and SHA-256 checksum. The LanDrop release also includes its matching helper source. The Quick Share runtime uses [MultiDrop](https://github.com/digitaldanis/multidrop) under GPL-3.0-or-later.
+Each release provides a catalog manifest and the downloadable ZIPs and optional DLLs. WinLook verifies the size and SHA-256 of downloads. Optional DLLs must match the installer build. The LanDrop release also includes its matching helper source. The Quick Share runtime uses [MultiDrop](https://github.com/digitaldanis/multidrop) under GPL-3.0-or-later.
 
 Agent Status ships with WinLook. The release also provides the adapter source and checksum for manual setup and inspection.
 

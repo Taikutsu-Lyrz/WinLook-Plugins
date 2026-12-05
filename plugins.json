@@ -12,10 +12,10 @@
     {
       "id": "chrome-companion",
       "name": "Chrome companion",
-      "description": "Add YouTube and YouTube Music metadata, playback controls, and waveforms for readable media.",
-      "version": "1.2.0",
+      "description": "Add browser playback controls, YouTube metadata, readable waveforms, and video and article bookmarks.",
+      "version": "1.6.1",
       "asset": "WinLook-Chrome-Companion.zip",
-      "sha256": "826a118924a9893add4f63b3391b89ebb4162101e38216fb2eb9d5db5de25d4a"
+      "sha256": "e88e7b0af89004e054a44545d74c2f3ef2aa4fc7d835735dc7ee56e6f02cfe79"
     },
     {
       "id": "desktop-lyrics",
@@ -37,6 +37,24 @@
       "description": "Convert common image formats locally with a 12.2 MB ImageMagick download. Inspired by Filee by Myeonggu Kim (KnifeLemon) and contributors.",
       "version": "7.1.2-36",
       "provider": "imagemagick"
+    },
+    {
+      "id": "video-bookmarks",
+      "name": "Video Bookmarks",
+      "description": "Save your spot in videos, articles, and PDFs from the pill.",
+      "version": "1.0",
+      "winlookVersion": "0.2.10",
+      "asset": "WinLookVideoBookmarks.dll",
+      "sha256": "962a1593c7fce72044e4f04221286f00639e5d2edb397b0570cded5a94c9e6b8"
+    },
+    {
+      "id": "network-meter",
+      "name": "Network Meter",
+      "description": "Show live traffic and session totals for one Windows network adapter.",
+      "version": "1.0",
+      "winlookVersion": "0.2.10",
+      "asset": "WinLookNetworkMeter.dll",
+      "sha256": "3314194c874831bb5c2fcac30272feaf162c79c386a25a84b6a02befff618b15"
     }
   ]
 }
