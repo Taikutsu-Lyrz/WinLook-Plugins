@@ -55,6 +55,30 @@
       "winlookVersion": "0.2.10",
       "asset": "WinLookNetworkMeter.dll",
       "sha256": "3314194c874831bb5c2fcac30272feaf162c79c386a25a84b6a02befff618b15"
+    },
+    {
+      "id": "screen-tools",
+      "name": "Screen Tools",
+      "description": "Copy a pixel color or recognize text in a screen region with offline Windows OCR.",
+      "version": "1.0",
+      "asset": "WinLookScreenTools.dll",
+      "sha256": "979ad300c182d9087ced0e8ad23777671f8346fbffad65770f1144a1b4d61d7b"
+    },
+    {
+      "id": "peripheral-battery",
+      "name": "Peripheral Battery",
+      "description": "Show battery levels and low-battery alerts for compatible wireless peripherals.",
+      "version": "1.0",
+      "asset": "WinLookPeripheralBattery.dll",
+      "sha256": "0769cee983852516a5b20012a2aec92e9de10c8f8521ee52a7ed68d6b6336785"
+    },
+    {
+      "id": "desktop-widgets",
+      "name": "Desktop Widgets",
+      "description": "Add a desktop clock, system monitor, and a battery widget for supported peripherals.",
+      "version": "1.0",
+      "asset": "WinLookDesktopWidgets.dll",
+      "sha256": "b98f77a2fa643cd51bb1ea3b05b389e2d71855ad1adc44bd368daa2ae6786ced"
     }
   ]
 }

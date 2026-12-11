@@ -57,6 +57,16 @@ See live download and upload rates in the idle pill and expand it for the measur
 
 Video Bookmarks and Network Meter are separate downloads. For offline installation, open the [matching WinLook installer release](https://github.com/Taikutsu-Lyrz/WinLook/releases/tag/v0.2.10), download the relevant DLL, then choose **Install from file** in the plugin details.
 
+## Screen Tools, Peripheral Battery, and Desktop Widgets
+
+Install these separately from **All settings → Plugins** in a WinLook build that supports the new add-ons. The compatible build checks each DLL against its published SHA-256.
+
+- **Screen Tools** adds Eyedropper and offline Windows OCR to Quick Actions.
+- **Peripheral Battery** shows charge levels and alerts for wireless accessories that report battery data.
+- **Desktop Widgets** adds a clock and a system monitor. Install Peripheral Battery as well to use the battery widget.
+
+Faridoon Yoldash (FYoldash) contributed the original implementations. The catalog release includes the corresponding native module source under GPL-3.0-or-later. [Original contribution](https://github.com/FYoldash/WinLook/commit/c3dd987481047ba0b4886617b63753e9d16bc9f0)
+
 ## File Converter
 
 Convert images locally by dropping them onto the WinLook pill. This optional plugin uses [ImageMagick](https://imagemagick.org/), the image engine used by [Filee by Myeonggu Kim (KnifeLemon) and contributors](https://github.com/KnifeLemon/Filee).
