@@ -13,9 +13,9 @@
       "id": "chrome-companion",
       "name": "Chrome companion",
       "description": "Add browser playback controls, YouTube metadata, readable waveforms, and video and article bookmarks.",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "asset": "WinLook-Chrome-Companion.zip",
-      "sha256": "e88e7b0af89004e054a44545d74c2f3ef2aa4fc7d835735dc7ee56e6f02cfe79"
+      "sha256": "cbb54975ad7ae7dd8b298d328473cb8b258f0bd6dc634f2d1e5af8c189733ded"
     },
     {
       "id": "desktop-lyrics",
@@ -68,9 +68,9 @@
       "id": "peripheral-battery",
       "name": "Peripheral Battery",
       "description": "Show battery levels and low-battery alerts for compatible wireless peripherals.",
-      "version": "1.0",
+      "version": "1.1",
       "asset": "WinLookPeripheralBattery.dll",
-      "sha256": "0769cee983852516a5b20012a2aec92e9de10c8f8521ee52a7ed68d6b6336785"
+      "sha256": "adbe4d0c1f78abc25283b8da7e6274b2f2ad310978da7a176afead9777d85fd2"
     },
     {
       "id": "desktop-widgets",
