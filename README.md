@@ -78,6 +78,18 @@ Convert images locally by dropping them onto the WinLook pill. This optional plu
 
 Supports PNG, JPEG, WebP, BMP, GIF, TIFF, ICO, and AVIF. Animated and multipage images use the first frame or page.
 
+The default Plugins view separates **Installed** and **Available**. Choose **All**, **Installed**, **Not installed**, **Enabled**, or **Disabled** to use both columns for matching items. Sort by name or status and search within the results.
+
+### YouTube Downloader
+
+Open **All settings → Plugins**, choose **Not installed**, and install **YouTube Downloader**. The DLL, yt-dlp and FFmpeg are separate downloads. Install yt-dlp from the downloader card, then paste a public YouTube link or select **Current video** with the paired Chrome companion. Check the link, choose an MP4 quality or MP3 bitrate, and select **Download**. Use **Cancel** to stop a job. FFmpeg is required for MP3 and for merging separate audio and video tracks.
+
+The plugin checks tool downloads against upstream SHA-256 checksums. A supported JavaScript runtime such as Node.js or Deno can make additional formats available. The companion supplies a video ID. WinLook never requests browser cookies. YouTube may require sign-in or restrict a format. In those cases, use YouTube’s own playback or download options. Only save media you have permission to download.
+
+In plugin details, choose a folder, opt into playlists, manage metadata, clear local download history or remove managed tools. Removing the plugin leaves saved media alone. The default folder is **Downloads → WinLook Media**.
+
+Thanks to [Faridoon Yoldash](https://github.com/FYoldash) for the downloader engine and filter and sort features in [PR #2](https://github.com/Taikutsu-Lyrz/WinLook/pull/2). External tools are provided by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg Builds](https://github.com/yt-dlp/FFmpeg-Builds).
+
 ## Release files
 
 Each release provides a catalog manifest and the downloadable ZIPs and optional DLLs. WinLook verifies the size and SHA-256 of downloads. Optional DLLs must match the installer build. The LanDrop release also includes its matching helper source. The Quick Share runtime uses [MultiDrop](https://github.com/digitaldanis/multidrop) under GPL-3.0-or-later.

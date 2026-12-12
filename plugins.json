@@ -79,6 +79,14 @@
       "version": "1.0",
       "asset": "WinLookDesktopWidgets.dll",
       "sha256": "b98f77a2fa643cd51bb1ea3b05b389e2d71855ad1adc44bd368daa2ae6786ced"
+    },
+    {
+      "id": "youtube-downloader",
+      "name": "YouTube Downloader",
+      "description": "Save public YouTube videos as MP4 or MP3 from a link or the paired Chrome companion. Requires separate yt-dlp tools.",
+      "version": "1.0",
+      "asset": "WinLookDownloader.dll",
+      "sha256": "357c818d2c99c84f3e7e5cf6d419625dc9faeabcb34090df7bd6473b5c44e759"
     }
   ]
 }
