@@ -13,9 +13,9 @@
       "id": "chrome-companion",
       "name": "Chrome companion",
       "description": "Add browser playback controls, YouTube metadata, readable waveforms, and video and article bookmarks.",
-      "version": "1.6.2",
+      "version": "1.6.3",
       "asset": "WinLook-Chrome-Companion.zip",
-      "sha256": "cbb54975ad7ae7dd8b298d328473cb8b258f0bd6dc634f2d1e5af8c189733ded"
+      "sha256": "3b03f19debb6e49c3c3880f1d86c8c9842cd9cb03beb7e841cee90f82d675a9c"
     },
     {
       "id": "desktop-lyrics",
@@ -27,8 +27,8 @@
     {
       "id": "agent-status",
       "name": "Agent Status",
-      "description": "Follow Codex, OpenCode, Claude Code, and DeepSeek Harness in the pill. See activity, reply previews, and requests for attention.",
-      "version": "0.1.0",
+      "description": "Follow Codex, OpenCode, Claude Code, Cursor, and DeepSeek Harness in the pill. See activity, reply previews, and requests for attention.",
+      "version": "0.1.1",
       "bundled": true
     },
     {
@@ -83,10 +83,11 @@
     {
       "id": "youtube-downloader",
       "name": "YouTube Downloader",
-      "description": "Save public YouTube videos as MP4 or MP3 from a link or the paired Chrome companion. Requires separate yt-dlp tools.",
-      "version": "1.0",
+      "description": "Save public YouTube videos as MP4 or MP3 from a link or the paired Chrome companion. Guided setup installs yt-dlp, FFmpeg, and a JavaScript runtime.",
+      "version": "1.1",
+      "winlookVersion": "0.2.14",
       "asset": "WinLookDownloader.dll",
-      "sha256": "357c818d2c99c84f3e7e5cf6d419625dc9faeabcb34090df7bd6473b5c44e759"
+      "sha256": "e364c7573ed21529de38c4727224845e5f85f33828e465a224f7b7654cf72acf"
     }
   ]
 }

@@ -28,17 +28,19 @@ Desktop Lyrics installs through the WinLook setup and can be restored from its p
 
 ## Agent Status
 
-Follow Codex, OpenCode, Claude Code, and DeepSeek Harness from the WinLook pill. The details depend on the connected client and can include the chat title, elapsed time, activity, and a short final reply.
+Follow Codex, OpenCode, Claude Code, Cursor, and DeepSeek Harness from the WinLook pill. The details depend on the connected client and can include the chat title, elapsed time, activity, and a short final reply.
 
 1. Install WinLook 0.2.9 or later and open **All settings → Plugins → Agent Status**.
 2. Select **Install bundled plugin**, then choose the clients you use and select **Connect selected**. Automatic setup uses Node.js.
 3. Review the WinLook hooks in Codex if prompted. In WinLook, choose **Verify setup** to check for a signal from each connected client.
 
+Cursor support requires WinLook 0.2.14 or later. WinLook adds its hooks to `%USERPROFILE%\.cursor\hooks.json` and keeps your other hooks. Start a new Cursor agent chat after connecting.
+
 In WinLook 0.2.10, hold a compact agent notice to return to its app or terminal in click-to-expand mode. In hover-to-expand mode, click the notice. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/v0.2.10/agent-status)
 
 ## Chrome Companion
 
-Chrome Companion 1.6.1 adds YouTube and YouTube Music metadata, playback controls, waveforms for readable media, and support for capturing and reopening bookmarks.
+Chrome Companion 1.6.3 adds YouTube and YouTube Music metadata, playback controls including **Previous** and **Next**, waveforms for readable media, and support for capturing and reopening bookmarks.
 
 1. Open **Plugins → Chrome companion** and choose **Open extension folder**. Or download **WinLook-Chrome-Companion.zip** from the latest release and extract it.
 2. In Chrome, open `chrome://extensions`, enable **Developer mode**, and select **Load unpacked**. Choose the folder containing `manifest.json`.
@@ -49,7 +51,7 @@ Chrome Companion 1.6.1 adds YouTube and YouTube Music metadata, playback control
 
 Save the current spot in a video, an article, or a PDF from **Bookmark** in the pill’s Quick Actions. Open **Plugins → Video Bookmarks → View bookmarks** to reopen the item, copy its link, edit the position or note, or delete it.
 
-Use WinLook 0.2.10 and Chrome Companion 1.6.1 for browser capture. Install Video Bookmarks from **All settings → Plugins**. If the browser can’t read a position, enter the link and position manually. Bookmarks are stored on your PC.
+Use WinLook 0.2.10 and Chrome Companion 1.6.1 or later for browser capture. Install Video Bookmarks from **All settings → Plugins**. If the browser can’t read a position, enter the link and position manually. Bookmarks are stored on your PC.
 
 ## Network Meter
 
@@ -82,13 +84,13 @@ The default Plugins view separates **Installed** and **Available**. Choose **All
 
 ### YouTube Downloader
 
-Open **All settings → Plugins**, choose **Not installed**, and install **YouTube Downloader**. The DLL, yt-dlp and FFmpeg are separate downloads. Install yt-dlp from the downloader card, then paste a public YouTube link or select **Current video** with the paired Chrome companion. Check the link, choose an MP4 quality or MP3 bitrate, and select **Download**. Use **Cancel** to stop a job. FFmpeg is required for MP3 and for merging separate audio and video tracks.
+Open **All settings → Plugins**, choose **Not installed**, and install **YouTube Downloader**. Downloader 1.1 requires WinLook 0.2.14 or later. The DLL and its tools are separate downloads. Open **Plugins → YouTube Downloader → Dependencies** to install yt-dlp, FFmpeg with ffprobe, and Deno as a JavaScript runtime, or follow the guided setup in the downloader card. Then paste a public YouTube link or select **Current video** with the paired Chrome companion. Check the link, choose an MP4 quality or MP3 bitrate, and select **Download**. Collapse the panel to follow progress in the pill. Use **Cancel** to stop a job. FFmpeg is required for MP3 and for merging separate audio and video tracks.
 
-The plugin checks tool downloads against upstream SHA-256 checksums. A supported JavaScript runtime such as Node.js or Deno can make additional formats available. The companion supplies a video ID. WinLook never requests browser cookies. YouTube may require sign-in or restrict a format. In those cases, use YouTube’s own playback or download options. Only save media you have permission to download.
+The plugin checks tool downloads against upstream SHA-256 checksums. YouTube often needs a JavaScript runtime such as Deno or Node.js to unlock formats. The companion supplies a video ID. WinLook never requests browser cookies. YouTube may require sign-in or restrict a format. In those cases, use YouTube’s own playback or download options. Only save media you have permission to download.
 
 In plugin details, choose a folder, opt into playlists, manage metadata, clear local download history or remove managed tools. Removing the plugin leaves saved media alone. The default folder is **Downloads → WinLook Media**.
 
-Thanks to [Faridoon Yoldash](https://github.com/FYoldash) for the downloader engine and filter and sort features in [PR #2](https://github.com/Taikutsu-Lyrz/WinLook/pull/2). External tools are provided by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg Builds](https://github.com/yt-dlp/FFmpeg-Builds).
+Thanks to [Faridoon Yoldash](https://github.com/FYoldash) for the downloader engine and filter and sort features in [PR #2](https://github.com/Taikutsu-Lyrz/WinLook/pull/2). External tools are provided by [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg Builds](https://github.com/yt-dlp/FFmpeg-Builds), and [Deno](https://github.com/denoland/deno).
 
 ## Release files
 
