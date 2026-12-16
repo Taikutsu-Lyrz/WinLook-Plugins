@@ -28,7 +28,7 @@
       "id": "agent-status",
       "name": "Agent Status",
       "description": "Follow Codex, OpenCode, Claude Code, Cursor, and DeepSeek Harness in the pill. See activity, reply previews, and requests for attention.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "bundled": true
     },
     {
