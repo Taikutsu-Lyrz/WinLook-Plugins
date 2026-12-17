@@ -34,11 +34,11 @@ Follow Codex, OpenCode, Claude Code, Cursor, and DeepSeek Harness from the WinLo
 2. Select **Install bundled plugin**, then choose the clients you use and select **Connect selected**. Automatic setup uses Node.js.
 3. Review the WinLook hooks in Codex if prompted. In WinLook, choose **Verify setup** to check for a signal from each connected client.
 
-Agent Status 0.1.2 filters temporary Codex prompts that would otherwise show the project folder as a new task. The updated adapter ships with the next WinLook build after 0.2.14.
+WinLook 0.2.15 bundles Agent Status 0.1.3. It filters temporary Codex prompts and includes offline light and dark logos for all five supported agents. The artwork comes from [Lobe Icons](https://github.com/lobehub/lobe-icons) under the MIT license included with the adapter.
 
 Cursor support requires WinLook 0.2.14 or later. WinLook adds its hooks to `%USERPROFILE%\.cursor\hooks.json` and keeps your other hooks. Start a new Cursor agent chat after connecting.
 
-In WinLook 0.2.10, hold a compact agent notice to return to its app or terminal in click-to-expand mode. In hover-to-expand mode, click the notice. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/039293144f3ee1bdea96756e24c9f5c8b8c3a49b/agent-status)
+In WinLook 0.2.10, hold a compact agent notice to return to its app or terminal in click-to-expand mode. In hover-to-expand mode, click the notice. OpenCode can send an explicit approval or answer from the expanded panel when **Allow OpenCode replies** is enabled. [Adapter setup and source](https://github.com/Taikutsu-Lyrz/WinLook/tree/v0.2.15/agent-status)
 
 ## Chrome Companion
 
